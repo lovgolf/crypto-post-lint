@@ -1,0 +1,3 @@
+# Copy this to banned_terms.local.txt (it is gitignored) and add your own terms.
+# One term or phrase per line. Matching is whole-word and ignores case.
+example-private-term

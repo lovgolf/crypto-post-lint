@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-post-lint"
+version = "0.1.0"
+description = "Offline checker for crypto draft posts on X: length, AI-sounding words, shill and advice phrases, hashtags, repeats. Scores 0 to 50."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+crypto-post-lint = "crypto_post_lint.cli:main"
+
+[tool.setuptools]
+packages = ["crypto_post_lint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

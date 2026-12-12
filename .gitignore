@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Local-only files. Never commit these.
+banned_terms.txt
+banned_terms.local.txt
+*.local.txt
+history.jsonl
+*.history.jsonl
+.venv/
