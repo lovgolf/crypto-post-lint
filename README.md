@@ -1,5 +1,6 @@
 # crypto-post-lint
 
+[![tests](https://github.com/lovgolf/crypto-post-lint/actions/workflows/tests.yml/badge.svg)](https://github.com/lovgolf/crypto-post-lint/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An offline checker for crypto draft posts on X. Paste in a draft, get a **0 to 50 score** and a plain list of reasons: too long, AI-sounding words, em dashes, hype and "financial advice" wording, too many hashtags, or a repeat of something you already posted.
